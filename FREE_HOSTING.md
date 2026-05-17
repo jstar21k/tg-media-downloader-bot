@@ -67,7 +67,13 @@ nano .env
 python bot.py
 ```
 
-For auto-start and 24/7 running, see [deploy/oracle_free_vm.md](deploy/oracle_free_vm.md).
+For auto-start and 24/7 running, use [deploy/ubuntu_vps.md](deploy/ubuntu_vps.md).
+
+## Not Recommended For This Bot
+
+- Railway: you said not to use it.
+- Render free web service: free services can sleep, which is bad for a Telegram bot that should answer anytime.
+- Fly.io: no longer a real free-tier choice for new always-on use.
 
 ## Important
 

@@ -52,6 +52,8 @@ Good free options:
 
 If your laptop is off, the bot must run on Termux or a cloud VM. A Telegram bot cannot reply while the machine running `bot.py` is powered off.
 
+For VPS deployment, use [deploy/ubuntu_vps.md](deploy/ubuntu_vps.md). This works for Oracle Cloud Always Free and most Ubuntu VPS providers.
+
 ## Cookies For Instagram/Facebook
 
 Some Instagram/Facebook links need login cookies. Export cookies from your browser as `cookies.txt`, then set:
