@@ -1,0 +1,15 @@
+[Unit]
+Description=TG Media Downloader Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/ubuntu/tg-media-downloader-bot
+EnvironmentFile=/home/ubuntu/tg-media-downloader-bot/.env
+ExecStart=/home/ubuntu/tg-media-downloader-bot/.venv/bin/python /home/ubuntu/tg-media-downloader-bot/bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
