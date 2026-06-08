@@ -40,6 +40,17 @@ python bot.py
 
 You can also double-click `run_bot.bat` on Windows.
 
+## Android Termux Quick Start
+
+Copy this project to your phone, then in Termux:
+
+```bash
+cd /sdcard/Download/tg-media-downloader-bot
+bash termux_autorun.sh
+```
+
+The script installs packages, asks for your BotFather token, and starts the bot inside `tmux`.
+
 ## Free Hosting
 
 See [FREE_HOSTING.md](FREE_HOSTING.md).
